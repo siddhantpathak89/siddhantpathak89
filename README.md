@@ -1,17 +1,192 @@
-# 💫 About Me:
-I am currently working on Python Projects<br>Any Company<br>Internship<br>Python
+# 👋 Hi, I'm Siddhant Kumar Pathak
 
+### 💻 Computer Science Engineering Student | Software Developer | Problem Solver
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/siddhantttt._.89) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Siddhant Pathak) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/siddhant_89) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@SIDDHANT KUMAR PATHAK) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:siddhantanand9140@gmail.com) 
+I'm a **Computer Science Engineering student** passionate about building software, exploring new technologies, and solving real-world problems through code.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=siddhantpathak89&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=siddhantpathak89&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhantpathak89&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I enjoy working with **Web Development, Python, Java, C++, Databases, and Software Engineering** and I'm continuously improving my development and problem-solving skills.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=siddhantpathak89&icon=0&color=0)](https://visitcount.itsvg.in)
 
+## 🚀 About Me
+
+* 🎓 Computer Science Engineering Student
+* 💻 Interested in **Software Development & Full-Stack Development**
+* 🌱 Currently improving my skills in **Python, Java, Django, JavaScript & TypeScript**
+* 🧠 Interested in **DSA, Web Development, Databases & Cloud Technologies**
+* 🔨 Love building practical and real-world projects
+* 🤝 Open to learning, collaborating and contributing to interesting projects
+* 🎯 Goal: Become a skilled Software Developer
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
+
+### 🌐 Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
+
+### 🗄️ Database & Tools
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+
+---
+
+# 📌 My Projects
+
+## 🌐 WebDio
+
+**TypeScript | Web Development**
+
+A web development project focused on creating a modern and functional web application.
+
+**Key Highlights:**
+
+* Responsive web interface
+* Modern web development approach
+* Component-based development
+* Focus on clean and maintainable code
+
+🔗 [View WebDio](https://github.com/siddhantpathak89/WebDio)
+
+---
+
+## 🏨 HotelSphere
+
+**Java | Hotel Management**
+
+A fully functional hotel management system designed to simplify and manage important hotel operations.
+
+**Key Highlights:**
+
+* Hotel management functionality
+* Structured application architecture
+* Management of hotel-related operations
+* Developed and tested as a functional software project
+
+🔗 [View HotelSphere](https://github.com/siddhantpathak89/HotelSphere)
+
+---
+
+## 🤖 AI-Participants
+
+**HTML | AI Project**
+
+A project focused on an AI-related application/interface and exploring the implementation of AI-based concepts.
+
+🔗 [View AI-Participants](https://github.com/siddhantpathak89/AI-Participants)
+
+---
+
+## 🧠 AI Participant
+
+**JavaScript | AI / Web Development**
+
+A JavaScript-based project exploring AI-related functionality and interactive web development.
+
+🔗 [View ai-participant](https://github.com/siddhantpathak89/ai-participant)
+
+---
+
+## 🎛️ SmartController
+
+**C++ | Software Development**
+
+A C++ project focused on implementing controller-related functionality and programming concepts.
+
+**Key Highlights:**
+
+* C++ implementation
+* Logical programming
+* Controller-based functionality
+* Focus on efficient code structure
+
+🔗 [View SmartController](https://github.com/siddhantpathak89/SmartController)
+
+---
+
+# 📚 Currently Learning
+
+```text
+DSA & Problem Solving
+        ↓
+Web Development
+        ↓
+Python & Django
+        ↓
+Java & OOP
+        ↓
+Databases & SQL
+        ↓
+Cloud & Software Engineering
+```
+
+---
+
+# 💡 Areas of Interest
+
+* 💻 Software Development
+* 🌐 Full-Stack Web Development
+* 🐍 Python Development
+* ☕ Java Development
+* 🗄️ Database Management
+* 🧩 Data Structures & Algorithms
+* ☁️ Cloud Computing
+* 🤖 Artificial Intelligence
+
+---
+
+# 📊 GitHub Statistics
+
+![Siddhant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhantpathak89\&show_icons=true\&theme=tokyonight\&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhantpathak89\&layout=compact\&theme=tokyonight\&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=siddhantpathak89\&theme=tokyonight\&hide_border=true)
+
+---
+
+# 🏆 My Developer Goals
+
+```text
+✓ Build real-world projects
+✓ Strengthen DSA & problem-solving
+✓ Improve full-stack development skills
+✓ Learn modern technologies
+✓ Contribute to open-source
+✓ Become a professional Software Developer
+```
+
+---
+
+# 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/siddhantpathak89">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/Siddhant">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>⭐ Thanks for visiting my profile!</b>
+  <br/>
+  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
+</p>
