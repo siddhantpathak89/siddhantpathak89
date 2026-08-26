@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Siddhant Kumar Pathak
 
-### 💻 Computer Science Engineering Student | Software Developer | Problem Solver
+### 💻 Information Technology Student | Software Developer | Problem Solver
 
-I'm a **Computer Science Engineering student** passionate about building software, exploring new technologies, and solving real-world problems through code.
+I'm a **Information Technology student** passionate about building software, exploring new technologies, and solving real-world problems through code.
 
 I enjoy working with **Web Development, Python, Java, C++, Databases, and Software Engineering** and I'm continuously improving my development and problem-solving skills.
 
@@ -10,7 +10,7 @@ I enjoy working with **Web Development, Python, Java, C++, Databases, and Softwa
 
 ## 🚀 About Me
 
-* 🎓 Computer Science Engineering Student
+* 🎓 Information Technology Student
 * 💻 Interested in **Software Development & Full-Stack Development**
 * 🌱 Currently improving my skills in **Python, Java, Django, JavaScript & TypeScript**
 * 🧠 Interested in **DSA, Web Development, Databases & Cloud Technologies**
